@@ -33,8 +33,12 @@ The first start asks where to keep things; the suggested folders are fine:
 
 ## Something wrong?
 
-The log is at `%LOCALAPPDATA%\VisionSort\Card data\logs\visionsort.log` - send it along with what
-you were doing.
+Click **Report an issue** in the app's top bar, say what happened and press **Send report** - no
+account needed. It goes privately to the VisionSort team with the app's log, a screenshot of the
+window and, from the Battle tab, the game; each is a switch you can turn off, and your Windows user
+name is hidden. If it can't be sent, **Save report file** puts it in a zip on your Desktop.
+
+The log itself is at `%LOCALAPPDATA%\VisionSort\Card data\logs\visionsort.log`.
 
 ---
 
