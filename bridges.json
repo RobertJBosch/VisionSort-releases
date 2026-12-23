@@ -1,0 +1,16 @@
+{
+ "format": 1,
+ "bridges": [
+  {
+   "contract": 1,
+   "version": "0.20.0",
+   "forge": "2.0.16",
+   "url": "https://github.com/RobertJBosch/public-utilities/releases/download/visionsort-bridge-0.20.0/visionsort-forge-bridge-0.20.0.jar",
+   "size": 317137,
+   "sha256": "70fe3e61a12d24fed5d729c02502b169dba6dbee176a87ee97fad922c80c9505",
+   "fixes": "The log says what moved or changed each card, and Auto pays for emerge",
+   "published": "2026-12-22"
+  }
+ ],
+ "withdrawn": []
+}
